@@ -24,5 +24,5 @@ Creamos productos únicos que reflejan identidad, estilo y creatividad, combinan
 
 ---
 
-## 📂 Estructura del proyecto
+## 📂 Estructura del proyecto:
 
